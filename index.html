@@ -905,7 +905,7 @@ div.innerHTML = `
     }
 
     function rollDrop() {
-      const chanceArtifact = 10000; //standard value = 10'000
+      const chanceArtifact = 2500; //was value = 10'000
 
       const artifactRoll = Math.floor(Math.random() * chanceArtifact);
 
@@ -918,7 +918,7 @@ div.innerHTML = `
           type: 'Artefatto'
         };
       }
-      const chanceGem = 2000 //standard value = 2'000
+      const chanceGem = 1000 //was value = 2'000
       const gemRoll = Math.floor(Math.random() * chanceGem);
 
       if(gemRoll === 0) {
